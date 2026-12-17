@@ -4,6 +4,6 @@
 ```json
 {
   "rewrites": [
-    { "source": "/", "destination": "https://asicodm.vercel/asic-01.html" }
+    { "source": "/", "destination": "https://asicdom.vercel/asic-01.html" }
   ]
 }
