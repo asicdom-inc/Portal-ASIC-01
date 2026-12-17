@@ -1,0 +1,41 @@
+
+---
+
+## 8. Despliegue
+
+1. Subir `asic-01.html` al repositorio.
+2. Configurar `vercel.json` con rewrite `/` → `/asic-01.html`.
+3. Variables de entorno:
+   - `SUPABASE_URL`
+   - `SUPABASE_KEY`
+   - `PAYPAL_CLIENT_ID`
+4. Configurar redirección desde `asicdom-acceso.vercel.app` con rol `professional` hacia ASIC-01.
+5. Verificar que el dominio esté en la lista de `return_url` de PayPal.
+
+---
+
+## 9. Seguridad y roles
+
+- **RLS en Supabase:** el profesional solo lee/escribe sus propios registros (`professionals.id = auth.uid()`).
+- **Lectura pública:** oportunidades abiertas, normativa y expediente público.
+- **MFA:** recomendado para cuentas con firma digital.
+- **Auditoría:** toda acción sensible se registra en `audit`.
+
+---
+
+## 10. Roadmap
+
+| Fase | Alcance |
+|---|---|
+| **Fase 1 (MVP)** | Perfil + evidencias + licitaciones con filtros + postulación + pagos PayPal. |
+| **Fase 2** | Solicitudes a comités con formulario dinámico + Q&A + notificaciones + ruta profesional con validación real. |
+| **Fase 3** | Bolsa freelance con postulación real + equipos multidisciplinarios + firma digital + multi-idioma. |
+
+---
+
+## 11. Contacto institucional
+
+- **ASICDOM, Inc.** — Asociación de Ingeniería y Consultoría Dominicana.
+- **Soporte:** _(correo institucional)_
+- **Back Office:** https://asicdom-backoffice.vercel.app/
+- **Acceso:** https://asicdom-acceso.vercel.app/
