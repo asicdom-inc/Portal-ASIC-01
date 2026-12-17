@@ -5,7 +5,7 @@ Portal institucional de **ASICDOM Connect** para ingenieros, arquitectos, consul
 - **Código de portal:** ASIC-01
 - **Ecosistema:** ASICDOM Connect (8 portales: ASIC-01 a ASIC-08)
 - **URL de acceso (login):** https://asicdom-acceso.vercel.app/
-- **URL del portal:** _(definir en despliegue, ej. https://(https://asicdom-acceso.vercel.app/?portal=ASIC-01))_
+- **URL del portal:** https://(https://asicdom-acceso.vercel.app/?portal=ASIC-01))_
 - **Back Office Central:** https://asicdom-backoffice.vercel.app/
 - **Proyecto Supabase:** `qabbnjbdxngepbgtdvor.supabase.co`
 - **Cuenta PayPal receptora:** `ejemplo@email.com`
