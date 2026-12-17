@@ -1,14 +1,14 @@
 # ASIC-01 · Portal de Profesionales y Consultores
 
-Portal institucional de **ASICDOM Connect** para ingenieros, arquitectos, consultores, especialistas, evaluadores, docentes y otros profesionales que desean registrarse, acreditar competencias, formarse y conectar con oportunidades de empleo, consultoría, licitaciones y proyectos.
+Portal institucional de **ASICDOM Connect** para ingenieros, arquitectos, consultores, especialistas, supervisores, inspectores, auditores, evaluadores, docentes y otros profesionales que desean registrarse, acreditar competencias, formarse y conectar con oportunidades de empleo, consultoría, licitaciones y proyectos.
 
 - **Código de portal:** ASIC-01
 - **Ecosistema:** ASICDOM Connect (8 portales: ASIC-01 a ASIC-08)
 - **URL de acceso (login):** https://asicdom-acceso.vercel.app/
-- **URL del portal:** _(definir en despliegue, ej. https://asic-01.vercel.app)_
+- **URL del portal:** _(definir en despliegue, ej. https://(https://asicdom-acceso.vercel.app/?portal=ASIC-01))_
 - **Back Office Central:** https://asicdom-backoffice.vercel.app/
 - **Proyecto Supabase:** `qabbnjbdxngepbgtdvor.supabase.co`
-- **Cuenta PayPal receptora:** `fedorabueno@gmail.com`
+- **Cuenta PayPal receptora:** `ejemplo@email.com`
 
 ---
 
