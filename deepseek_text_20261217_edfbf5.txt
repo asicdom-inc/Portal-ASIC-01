@@ -36,6 +36,6 @@
 ## 11. Contacto institucional
 
 - **ASICDOM, Inc.** — Asociación de Ingeniería y Consultoría Dominicana.
-- **Soporte:** _(correo institucional)_
+- **Soporte:** _(asicdom@gmail.com)_
 - **Back Office:** https://asicdom-backoffice.vercel.app/
 - **Acceso:** https://asicdom-acceso.vercel.app/
