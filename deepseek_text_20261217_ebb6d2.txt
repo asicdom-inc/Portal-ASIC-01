@@ -1,0 +1,9 @@
+
+### `vercel.json` sugerido
+
+```json
+{
+  "rewrites": [
+    { "source": "/", "destination": "/asic-01.html" }
+  ]
+}
