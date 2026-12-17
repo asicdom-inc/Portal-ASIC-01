@@ -9,6 +9,15 @@ Portal institucional de **ASICDOM Connect** para ingenieros, arquitectos, consul
 - **Back Office Central:** https://asicdom-backoffice.vercel.app/
 - **Proyecto Supabase:** `qabbnjbdxngepbgtdvor.supabase.co`
 - **Cuenta PayPal receptora:** `ejemplo@email.com`
+- **Sitio web principal:** asicdom.vercel.app
+- **Portal profesionales y consultores:** https://asicdom.vercel.app/?portal=profesionales
+- **Portal Instrumental gubernamental:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal ONG y Fundaciones:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal Empresas:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal Asociaciones y colegios:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal Organismos internacionales:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal Asicdom Institucional:**https://asicdom.vercel.app/?portal=profesionales
+- **Portal Comites y Comisiones:**https://asicdom.vercel.app/?portal=profesionales
 
 ---
 
