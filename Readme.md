@@ -48,7 +48,7 @@ ASIC-01 es el punto de entrada del talento profesional al ecosistema ASICDOM. Pe
 | **Ruta Profesional** | Progreso hacia Consultor, Supervisor y Auditor con requisitos, barra de avance y pagos asociados. |
 | **Licitaciones y Matching** | Oportunidades nacionales e internacionales con % de compatibilidad, filtros por ámbito, tipo, texto y orden. Botones para postular y comprar PIN. |
 | **Bolsa Freelance / Remoto** | Proyectos cortos y consultorías remotas con filtros por modalidad y habilidad. |
-| **Formación y Certificación** | Catálogo de cursos, diplomados y programas (FIDIC, Plantel Seguro, Auditor EDA, Documentos Técnicos). |
+| **Formación y Certificación** | Catálogo de cursos, diplomados y programas (FIDIC, Plantel Seguro, Hospital Seguro, Empresa Segura, Auditor EDA, Documentos Técnicos). |
 | **Directivas y Agencias** | Grupos multidisciplinarios coordinados por directivas de comités (CID, Comité 28, CEMID, EDA) y misiones internacionales (BID, BM, CAF, OMCI). |
 | **Solicitudes a Comités** | Formulario dinámico según el comité destino (CID, EDA, CEMID, Comité 28, Protección al Emprendedor, Tratados MLA). |
 | **Mis Pagos** | Historial de pagos y pagos pendientes vía PayPal. |
